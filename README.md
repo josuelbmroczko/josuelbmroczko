@@ -1,73 +1,43 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=00BFFF,042940&height=200&section=header&text=Josuel%20Mroczko%20💻&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
-
-
-<div align="center" style="display: flex; justify-content: center; gap: 8px;">
-  <img src="https://img.shields.io/badge/Java-11%2B-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-</div>
-
----
-
-### 🛠️ Minhas Ferramentas e Tecnologias
-
-<p align="center">
-  <strong>&lt; Back-end /&gt;</strong><br>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" alt="java" width="40" height="40"/></a>
-  <a href="https://spring.io/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="spring" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" alt="docker" width="40" height="40"/></a>
-  <a href="https://maven.apache.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" alt="maven" width="40" height="40"/></a>
-  
-  <br><strong>&lt; Front-end /&gt;</strong><br>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="40" height="40"/></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/></a>
-</p>
-
----
-
-### 🧠 Sobre mim
-
--   💻 Apaixonado por construir **APIs robustas** e soluções back-end escaláveis com **Java e Spring**.
--   ☕ Desenvolvedor back-end movido a café (e um pouco de front-end para relaxar).
--   🐘 Focado em modelagem de dados, performance e arquitetura de sistemas.
--   💼 Fundador da **Loquaz** — onde ideias viram experiências digitais completas.
--   🚀 Atualmente focado em **microserviços, segurança de APIs e integrações**.
-
----
-
-### 📊 GitHub Stats
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:042940,100:00BFFF&height=180&section=header&text=Josuel%20Mroczko&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Desenvolvedor%20Back-end%20%7C%20Java%20e%20Spring&descAlignY=68&descSize=18" alt="Josuel Mroczko, desenvolvedor back-end Java e Spring" />
+ 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=josuelbmroczko&show_icons=true&theme=catppuccin_dark&count_private=true&hide_title=true&hide_border=true&border_radius=10" />
-  <br>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josuelbmroczko&layout=compact&theme=catppuccin_dark&hide_border=true&border_radius=10" />
+  <a href="https://www.linkedin.com/in/josuel-mroczko-677b36183/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:josuelbeserramroczko@email.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://app-loquaz.com/"><img alt="Loquaz" src="https://img.shields.io/badge/Loquaz-8A2BE2?style=for-the-badge&logo=rocket&logoColor=white" /></a>
 </div>
-
----
-
-### 🤝 Conecte-se comigo
-
+ 
+## 🧠 Sobre mim
+ 
+Desenvolvedor back-end que gosta de construir **APIs robustas e escaláveis** com **Java e Spring**. Movido a café ☕, com um pouco de front-end para relaxar.
+ 
+- 💼 Fundador da [**Loquaz**](https://app-loquaz.com/), onde ideias viram experiências digitais completas
+- 🚀 Foco atual: **microsserviços, segurança de APIs e integrações**
+- 🐘 Interesse forte em **modelagem de dados, performance e arquitetura de sistemas**
+ 
+## 🛠️ Tecnologias
+ 
+| Área | Ferramentas |
+| --- | --- |
+| **Back-end** | ![Java](https://img.shields.io/badge/Java_11%2B-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) |
+| **Dados e infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| **Front-end** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
+ 
+<!-- Descomente e preencha com 2 ou 3 projetos reais
+## 📌 Projetos em destaque
+ 
+- [**Nome do projeto**](link): o problema que resolve e as tecnologias usadas
+-->
+ 
+## 📊 GitHub Stats
+ 
 <div align="center">
-  <a href="https://www.linkedin.com/in/josuel-mroczko-677b36183/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:josuelbeserramroczko@email.com">
-    <img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://app-loquaz.com/" target="_blank">
-    <img alt="Loquaz" src="https://img.shields.io/badge/Loquaz-8A2BE2?style=for-the-badge&logo=rocket&logoColor=white" />
-  </a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=josuelbmroczko&show_icons=true&theme=catppuccin_mocha&hide_title=true&hide_border=true&border_radius=10" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josuelbmroczko&layout=compact&theme=catppuccin_mocha&hide_border=true&border_radius=10" alt="Linguagens mais usadas" />
 </div>
-
----
-
+ 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=josuelbmroczko&style=flat-square&color=00BFFF" alt="visitors"/>
+  <img src="https://komarev.com/ghpvc/?username=josuelbmroczko&style=flat-square&color=00BFFF" alt="Visitantes do perfil" />
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=042940,00BFFF&height=120&section=footer" />
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:042940,100:00BFFF&height=80&section=footer" alt="" />
+ 
